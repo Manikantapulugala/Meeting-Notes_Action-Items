@@ -1,0 +1,10 @@
+langchain
+langchain-core
+google-genai
+streamlit
+pydantic
+python-dotenv
+google-generativeai
+langchain-google-genai
+langsmith
+langfuse
